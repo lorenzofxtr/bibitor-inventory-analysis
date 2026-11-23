@@ -1,0 +1,12 @@
+# Raw data: too large for GitHub (100 MB per file limit).
+# See datasets/README.md to download.
+datasets/*.csv
+*.zip
+
+# Power BI backups
+*.pbix.bak
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
